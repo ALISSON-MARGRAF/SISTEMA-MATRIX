@@ -1,0 +1,80 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: #F3F4F6;
+    color: #1F2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #1F3A8A;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+header img {
+    width: 55px;
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+/* ===== BOTÃO PRINCIPAL ===== */
+.btn-principal {
+    background-color: #3B82F6;  
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-principal:hover {
+    background-color: #1F3A8A;
+}
+
+/* ===== LAYOUT ===== */
+main {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+}
+
+section {
+    flex: 1;
+    background: #FFFFFF;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #E5E7EB;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #1F3A8A;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
